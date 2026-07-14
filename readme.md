@@ -5,7 +5,7 @@
 
 ---
 
-![Baker Best Banner](file:///C:/Users/HP/Downloads/wdd_sys/assets/wdd.png)
+![Baker Best Banner](assets/wdd.png)
 
 ## 📖 Project Overview
 
@@ -33,7 +33,7 @@ In addition to the production-ready code files, this project includes a comprehe
 ## 🌟 Key Application Features
 
 1. **Self-Healing Backend (Database Fallback):**
-   The application uses a hybrid database connector ([db_connect.php](file:///c:/Users/HP/Downloads/wdd_sys/includes/db_connect.php)). If the primary MySQL database is offline, it automatically creates and seeds a local SQLite file (`database.sqlite`), maintaining 100% of the website's features (such as loading menus and saving orders/messages) without crashing.
+   The application uses a hybrid database connector ([db_connect.php](includes/db_connect.php)). If the primary MySQL database is offline, it automatically creates and seeds a local SQLite file (`database.sqlite`), maintaining 100% of the website's features (such as loading menus and saving orders/messages) without crashing.
 2. **Interactive Local Storage Cart:**
    A client-side shopping basket built in vanilla JS that synchronizes across all pages using HTML5 `localStorage`. Users can add items, modify quantities, view subtotals, and checkout without page-refresh delays.
 3. **Dynamic Opening Hours Indicator:**
@@ -100,7 +100,7 @@ Since the project features automatic SQLite fallback, you can run the entire sit
 
 1. Move the `wdd_sys` folder into your server's root folder (e.g. `C:\xampp\htdocs\baker_best`).
 2. Make sure your Apache and MySQL modules are started.
-3. Open [includes/db_connect.php](file:///c:/Users/HP/Downloads/wdd_sys/includes/db_connect.php) and adjust your credentials if needed:
+3. Open [includes/db_connect.php](includes/db_connect.php) and adjust your credentials if needed:
    ```php
    define('DB_HOST', 'localhost');
    define('DB_USER', 'root');
@@ -118,15 +118,11 @@ Since the project features automatic SQLite fallback, you can run the entire sit
 
 The accompanying reports in the `assignment_reports/` directory satisfy the core assessment aims of the Unit 13 syllabus:
 
-1. **[Task 1 Report (DNS & Server Stack)](file:///c:/Users/HP/Downloads/wdd_sys/assignment_reports/Task_1_DNS_and_Servers.md) (P1, P2, M1, M2):**  
+1. **[Task 1 Report (DNS & Server Stack)](assignment_reports/Task_1_DNS_and_Servers.md) (P1, P2, M1, M2):**  
    Covers domain name resolution systems, server configuration environments (LAMP/WAMP), HTTP/HTTPS protocol layers, and search engine ranking factors.
-2. **[Task 2 Report (Web Technologies)](file:///c:/Users/HP/Downloads/wdd_sys/assignment_reports/Task_2_Website_Technologies.md) (P3, P4, M3, D1):**  
+2. **[Task 2 Report (Web Technologies)](assignment_reports/Task_2_Website_Technologies.md) (P3, P4, M3, D1):**  
    Details the capabilities of frontend presentation and backend application layers, Wix/builder template models vs custom custom-built code, and tech stack choices.
-3. **[Task 3 Report (Design Document)](file:///c:/Users/HP/Downloads/wdd_sys/assignment_reports/Task_3_Design_Document.md) (P5, P6, M3/M4, D2):**  
+3. **[Task 3 Report (Design Document)](assignment_reports/Task_3_Design_Document.md) (P5, P6, M3/M4, D2):**  
    Contains client requirements, typography and colour stylesheets, **embedded SVG wireframes** for mobile and desktop screens, sitemaps, and development process evaluations.
-4. **[Task 4 Report (Test Plan & QA)](file:///c:/Users/HP/Downloads/wdd_sys/assignment_reports/Task_4_Test_Plan_and_QA.md) (P7, M5, D3):**  
+4. **[Task 4 Report (Test Plan & QA)](assignment_reports/Task_4_Test_Plan_and_QA.md) (P7, M5, D3):**  
    Consists of a structured master test plan with 11 core functional/database tests, continuous Quality Assurance (QA) logs, and project suggestions.
-
-
-1.
-2.
